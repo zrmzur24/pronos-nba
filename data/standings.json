@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T19:40:11+00:00",
+ "updated": "2026-11-29T20:04:01+00:00",
  "season": "2026-27",
  "started": true,
  "east": [
   {
    "team": "76ers",
    "w": 16,
-   "l": 4,
-   "pct": 0.8
+   "l": 5,
+   "pct": 0.7619048
   },
   {
    "team": "Hawks",
@@ -47,9 +47,9 @@
   },
   {
    "team": "Magic",
-   "w": 7,
+   "w": 8,
    "l": 10,
-   "pct": 0.4117647
+   "pct": 0.44444445
   },
   {
    "team": "Raptors",
@@ -58,40 +58,40 @@
    "pct": 0.3888889
   },
   {
-   "team": "Wizards",
+   "team": "Bulls",
    "w": 7,
    "l": 12,
    "pct": 0.36842105
   },
   {
-   "team": "Bulls",
-   "w": 6,
-   "l": 12,
-   "pct": 0.33333334
+   "team": "Wizards",
+   "w": 7,
+   "l": 13,
+   "pct": 0.35
   },
   {
    "team": "Pacers",
    "w": 6,
-   "l": 13,
-   "pct": 0.31578946
-  },
-  {
-   "team": "Hornets",
-   "w": 4,
-   "l": 13,
-   "pct": 0.23529412
+   "l": 14,
+   "pct": 0.3
   },
   {
    "team": "Nets",
+   "w": 5,
+   "l": 14,
+   "pct": 0.2631579
+  },
+  {
+   "team": "Hornets",
    "w": 4,
    "l": 14,
    "pct": 0.22222222
   },
   {
    "team": "Bucks",
-   "w": 2,
+   "w": 3,
    "l": 18,
-   "pct": 0.1
+   "pct": 0.14285715
   }
  ],
  "west": [
@@ -108,16 +108,16 @@
    "pct": 0.7894737
   },
   {
-   "team": "Grizzlies",
+   "team": "Rockets",
    "w": 15,
    "l": 5,
    "pct": 0.75
   },
   {
-   "team": "Rockets",
-   "w": 14,
+   "team": "Grizzlies",
+   "w": 15,
    "l": 5,
-   "pct": 0.7368421
+   "pct": 0.75
   },
   {
    "team": "Timberwolves",
@@ -144,16 +144,16 @@
    "pct": 0.6315789
   },
   {
-   "team": "Thunder",
+   "team": "Warriors",
    "w": 10,
    "l": 9,
    "pct": 0.5263158
   },
   {
-   "team": "Warriors",
+   "team": "Thunder",
    "w": 10,
-   "l": 9,
-   "pct": 0.5263158
+   "l": 10,
+   "pct": 0.5
   },
   {
    "team": "Suns",
