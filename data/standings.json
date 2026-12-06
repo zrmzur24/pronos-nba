@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:00:17+00:00",
+ "updated": "2026-12-06T19:59:25+00:00",
  "season": "2026-27",
  "started": true,
  "east": [
@@ -16,10 +16,10 @@
    "pct": 0.6666667
   },
   {
-   "team": "Pistons",
-   "w": 14,
-   "l": 7,
-   "pct": 0.6666667
+   "team": "Celtics",
+   "w": 15,
+   "l": 8,
+   "pct": 0.65217394
   },
   {
    "team": "Hawks",
@@ -28,7 +28,7 @@
    "pct": 0.6363636
   },
   {
-   "team": "Celtics",
+   "team": "Pistons",
    "w": 14,
    "l": 8,
    "pct": 0.6363636
@@ -120,13 +120,13 @@
    "pct": 0.73913044
   },
   {
-   "team": "Trail Blazers",
-   "w": 15,
-   "l": 7,
-   "pct": 0.6818182
+   "team": "Grizzlies",
+   "w": 16,
+   "l": 8,
+   "pct": 0.6666667
   },
   {
-   "team": "Grizzlies",
+   "team": "Trail Blazers",
    "w": 15,
    "l": 8,
    "pct": 0.65217394
